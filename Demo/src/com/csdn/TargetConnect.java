@@ -16,12 +16,12 @@ public class TargetConnect extends ConnectedVimServiceBase {
     String[] hcTree = {"HistoryCollector",
             "EventHistoryCollector", "TaskHistoryCollector"};
     public TargetConnect(String url, String userName, String password) {
-        connection.setUrl(url);         //ÕâÀïµÄurl¸ñÊ½Îªhttps://vcenterip/sdk
-        connection.setUsername(userName);   //vcenterµÄÓÃ»§Ãû
-        connection.setPassword(password);  //¶ÔÓ¦µÄÃÜÂë
+        connection.setUrl(url);         //è¿™é‡Œçš„urlæ ¼å¼ä¸ºhttps://vcenterip/sdk
+        connection.setUsername(userName);   //vcenterçš„ç”¨æˆ·å
+        connection.setPassword(password);  //å¯¹åº”çš„å¯†ç 
         connection.connect();
         propCollectorRef = connection.getServiceContent().getPropertyCollector();
-        //¼ì²éÊÇ·ñµÇÂ¼³É¹¦
+        //æ£€æŸ¥æ˜¯å¦ç™»å½•æˆåŠŸ
         System.out.println(connection.getServiceContent().getAbout().getInstanceUuid());
     }
 
